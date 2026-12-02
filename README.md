@@ -191,6 +191,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0210-course-schedule-ii](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -199,6 +200,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0210-course-schedule-ii](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
 ## Graph Theory
 |  |
 | ------- |
@@ -206,6 +208,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0210-course-schedule-ii](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
 | [1584-min-cost-to-connect-all-points](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
 |  |
@@ -261,6 +264,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
@@ -269,4 +273,12 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
