@@ -77,6 +77,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0096-unique-binary-search-trees) |
