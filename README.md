@@ -181,6 +181,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0200-number-of-islands](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
 | [1584-min-cost-to-connect-all-points](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1584-min-cost-to-connect-all-points) |
+| [1971-find-if-path-exists-in-graph](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -196,6 +197,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0310-minimum-height-trees](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
+| [1971-find-if-path-exists-in-graph](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -205,6 +207,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0310-minimum-height-trees](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
+| [1971-find-if-path-exists-in-graph](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
@@ -214,6 +217,7 @@ All the lab works, solutions and lectures from this course. Leetcode, codewars, 
 | [0399-evaluate-division](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/0743-network-delay-time) |
 | [1584-min-cost-to-connect-all-points](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1584-min-cost-to-connect-all-points) |
+| [1971-find-if-path-exists-in-graph](https://github.com/p3kinnn/CSS-215-Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |
